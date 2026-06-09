@@ -6,3 +6,18 @@ document.addEventListener("turbo:load", () => {
     $(this).css('color', 'red');
   });
 });
+
+const opt = {
+  loop: true, 
+  pagination: { 
+    el: '.swiper-pagination', 
+  },
+  navigation: { 
+    nextEl: '.swiper-button-next',
+    prevEl: '.swiper-button-prev',
+  }
+}
+
+document.addEventListener("turbo:load", () => {
+  new Swiper('.swiper', opt);
+});

@@ -7,3 +7,4 @@ pin "@hotwired/stimulus-loading", to: "stimulus-loading.js"
 pin_all_from "app/javascript/controllers", under: "controllers"
 pin "script", to: "script.js"
 pin "jquery" # @4.0.0
+pin "swiper" # @12.2.0

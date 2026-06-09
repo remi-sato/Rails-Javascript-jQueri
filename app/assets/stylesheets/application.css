@@ -8,3 +8,14 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+
+
+ .swiper{
+  width: 600px;
+  height: 300px;
+ }
+
+ :root{
+  --swiper-navigation-color: #111;
+  --swiper-pagination-color: #111;
+ }
